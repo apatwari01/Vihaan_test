@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mobile DNS Test</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .test {
+            background: #f0f0f0;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        .working { background: #d4edda; }
+        .failed { background: #f8d7da; }
+    </style>
+</head>
+<body>
+    <h1>Mobile Access Test</h1>
+    
+    <div class="test">
+        <h2>Your Network Info:</h2>
+        <p>If you see this page, the tunnel is working!</p>
+        <p>URL: https://65dc0ace3b79.ngrok-free.app</p>
+    </div>
+    
+    <div class="test working">
+        <h2>✓ Success!</h2>
+        <p>Your mobile can access the tunnel.</p>
+    </div>
+    
+    <div class="test">
+        <h2>Quick Solutions if Not Working:</h2>
+        <ol>
+            <li>Switch to mobile data (turn off WiFi)</li>
+            <li>Install 1.1.1.1 app by Cloudflare</li>
+            <li>Use a different browser</li>
+            <li>Clear browser cache and cookies</li>
+        </ol>
+    </div>
+</body>
+</html>

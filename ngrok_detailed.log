@@ -1,0 +1,44 @@
+{"lvl":"info","msg":"no configuration paths supplied","t":"2025-08-02T15:49:45.816667693+08:00"}
+{"lvl":"info","msg":"using configuration at default config path","path":"/home/apatwari/.config/ngrok/ngrok.yml","t":"2025-08-02T15:49:45.816795496+08:00"}
+{"err":"\u003cnil\u003e","lvl":"info","msg":"open config file","path":"/home/apatwari/.config/ngrok/ngrok.yml","t":"2025-08-02T15:49:45.816816399+08:00"}
+{"addr":"127.0.0.1:4040","allow_hosts":null,"lvl":"info","msg":"starting web service","obj":"web","t":"2025-08-02T15:49:45.857954589+08:00"}
+{"lvl":"info","msg":"client session established","obj":"tunnels.session","t":"2025-08-02T15:49:46.149527872+08:00"}
+{"lvl":"info","msg":"tunnel session started","obj":"tunnels.session","t":"2025-08-02T15:49:46.149738183+08:00"}
+{"addr":"http://localhost:8080","lvl":"info","msg":"started tunnel","name":"command_line","obj":"tunnels","t":"2025-08-02T15:49:46.216492937+08:00","url":"https://e02efee2c7d9.ngrok-free.app"}
+{"id":"502879f03a711a61","lvl":"info","msg":"start","pg":"/grpc/agent.Web/State","t":"2025-08-02T15:49:49.996116982+08:00"}
+{"id":"351e663821359661","lvl":"info","msg":"start","pg":"/api/tunnels","t":"2025-08-02T15:49:58.166245356+08:00"}
+{"dur":"427.084µs","id":"351e663821359661","lvl":"info","msg":"end","pg":"/api/tunnels","status":200,"t":"2025-08-02T15:49:58.166663442+08:00"}
+{"dur":"1h15m4.689423061s","id":"502879f03a711a61","lvl":"info","msg":"end","pg":"/grpc/agent.Web/State","status":200,"t":"2025-08-02T16:59:50.919227887+08:00"}
+{"err":"read EOF from remote peer","id":"a3f1f51cf1fa","lvl":"eror","msg":"session closed, starting reconnect loop","obj":"csess","t":"2025-08-02T16:59:51.786875143+08:00"}
+{"lvl":"info","msg":"client session established","obj":"tunnels.session","t":"2025-08-02T16:59:54.611133339+08:00"}
+{"lvl":"info","msg":"tunnel session started","obj":"tunnels.session","t":"2025-08-02T16:59:54.611255562+08:00"}
+{"id":"b0a2cd9f7ccedb7a","lvl":"info","msg":"start","pg":"/grpc/agent.Web/State","t":"2025-08-02T16:59:54.925885182+08:00"}
+{"clientid":"150cd8d8f19d3e7094bdcb1aeab05469","id":"9610f7f6d40f","lvl":"eror","msg":"heartbeat timeout, terminating session","obj":"csess","t":"2025-08-02T17:02:35.839161188+08:00"}
+{"dur":"1h38m55.119956999s","id":"b0a2cd9f7ccedb7a","lvl":"info","msg":"end","pg":"/grpc/agent.Web/State","status":200,"t":"2025-08-02T21:45:01.562811591+08:00"}
+{"err":"read tcp 172.30.41.136:39508-\u003e13.228.59.63:443: read: connection reset by peer","id":"a3f1f51cf1fa","lvl":"eror","msg":"session closed, starting reconnect loop","obj":"csess","t":"2025-08-02T21:45:01.573186151+08:00"}
+{"lvl":"info","msg":"client session established","obj":"tunnels.session","t":"2025-08-02T21:46:50.453050811+08:00"}
+{"lvl":"info","msg":"tunnel session started","obj":"tunnels.session","t":"2025-08-02T21:46:50.453270666+08:00"}
+{"err":"read tcp 172.30.41.136:55786-\u003e52.220.69.60:443: read: connection reset by peer","id":"a3f1f51cf1fa","lvl":"eror","msg":"session closed, starting reconnect loop","obj":"csess","t":"2025-08-02T21:46:59.274032092+08:00"}
+{"lvl":"info","msg":"client session established","obj":"tunnels.session","t":"2025-08-02T23:11:32.189374936+08:00"}
+{"lvl":"info","msg":"tunnel session started","obj":"tunnels.session","t":"2025-08-02T23:11:32.18949857+08:00"}
+{"id":"8f88cee8039bea8c","lvl":"info","msg":"start","pg":"/grpc/agent.Web/State","t":"2025-08-02T23:11:35.637406104+08:00"}
+{"clientid":"150cd8d8f19d3e7094bdcb1aeab05469","id":"b60b77bed631","lvl":"eror","msg":"heartbeat timeout, terminating session","obj":"csess","t":"2025-08-02T23:11:45.570952252+08:00"}
+{"clientid":"150cd8d8f19d3e7094bdcb1aeab05469","id":"8ff825eef8f8","lvl":"eror","msg":"heartbeat timeout, terminating session","obj":"csess","t":"2025-08-02T23:11:51.813098223+08:00"}
+{"id":"be0dc13cfd761f12","lvl":"info","msg":"start","pg":"/api/tunnels","t":"2025-08-02T23:17:00.899832938+08:00"}
+{"dur":"1.475689ms","id":"be0dc13cfd761f12","lvl":"info","msg":"end","pg":"/api/tunnels","status":200,"t":"2025-08-02T23:17:00.901270215+08:00"}
+{"id":"ee1f1f86fc833b94","lvl":"info","msg":"start","pg":"/api/tunnels","t":"2025-08-02T23:22:43.702207668+08:00"}
+{"dur":"499.013µs","id":"ee1f1f86fc833b94","lvl":"info","msg":"end","pg":"/api/tunnels","status":200,"t":"2025-08-02T23:22:43.702684597+08:00"}
+{"id":"7dacd2b77dd30b8c","lvl":"info","msg":"start","pg":"/api/tunnels","t":"2025-08-02T23:22:43.980942519+08:00"}
+{"dur":"497.842µs","id":"7dacd2b77dd30b8c","lvl":"info","msg":"end","pg":"/api/tunnels","status":200,"t":"2025-08-02T23:22:43.981422124+08:00"}
+{"id":"3a62a3437dd2a366","lvl":"info","msg":"start","pg":"/api/tunnels","t":"2025-08-02T23:23:52.241828397+08:00"}
+{"dur":"1.070242ms","id":"3a62a3437dd2a366","lvl":"info","msg":"end","pg":"/api/tunnels","status":200,"t":"2025-08-02T23:23:52.242877013+08:00"}
+{"id":"a851a4411bfc","l":"127.0.0.1:8080","lvl":"info","msg":"join connections","obj":"join","r":"112.211.39.18:2917","t":"2025-08-02T23:23:52.716442228+08:00"}
+{"id":"6264ec1ef013","l":"127.0.0.1:8080","lvl":"info","msg":"join connections","obj":"join","r":"112.211.39.18:2492","t":"2025-08-02T23:24:01.460944868+08:00"}
+{"id":"f377171f7424f4df","lvl":"info","msg":"start","pg":"/api/tunnels","t":"2025-08-02T23:28:38.283234039+08:00"}
+{"dur":"305.08µs","id":"f377171f7424f4df","lvl":"info","msg":"end","pg":"/api/tunnels","status":200,"t":"2025-08-02T23:28:38.283529074+08:00"}
+{"id":"f0e763bf8fb8","l":"127.0.0.1:8080","lvl":"info","msg":"join connections","obj":"join","r":"112.211.39.18:2859","t":"2025-08-02T23:31:19.502251597+08:00"}
+{"id":"5246986a98232920","lvl":"info","msg":"start","pg":"/api/tunnels","t":"2025-08-02T23:31:30.92257647+08:00"}
+{"dur":"469.089µs","id":"5246986a98232920","lvl":"info","msg":"end","pg":"/api/tunnels","status":200,"t":"2025-08-02T23:31:30.923028431+08:00"}
+{"lvl":"info","msg":"received stop request","obj":"app","stopReq":{},"t":"2025-08-02T23:32:01.465488437+08:00"}
+{"err":"\u003cnil\u003e","lvl":"info","msg":"session closing","obj":"tunnels.session","t":"2025-08-02T23:32:01.466958567+08:00"}
+{"err":"reconnecting session closed","id":"a3f1f51cf1fa","lvl":"info","msg":"accept failed","obj":"csess","t":"2025-08-02T23:32:01.467320036+08:00"}

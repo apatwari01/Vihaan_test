@@ -1,0 +1,50 @@
+# Windows DNS Fix Instructions
+# ============================
+
+The ngrok domain cannot be resolved on Windows due to corporate DNS.
+Here's how to fix it:
+
+## Quick Fix (Manual):
+
+1. Open Notepad as Administrator:
+   - Right-click Notepad → Run as Administrator
+
+2. Open the hosts file:
+   - File → Open
+   - Navigate to: C:\Windows\System32\drivers\etc\
+   - Change file type to "All Files"
+   - Open the "hosts" file
+
+3. Add this line at the end:
+   13.229.3.203    e02efee2c7d9.ngrok-free.app
+
+4. Save the file
+
+5. Flush DNS cache:
+   - Open Command Prompt as Administrator
+   - Run: ipconfig /flushdns
+
+6. Now you can access: https://e02efee2c7d9.ngrok-free.app
+
+## Automated Fix:
+
+1. Open PowerShell as Administrator
+2. Navigate to: cd \\wsl$\Ubuntu\home\apatwari\vihaan_test
+3. Run: .\fix_windows_dns.ps1
+
+## Alternative Solutions:
+
+1. Use a different DNS server:
+   - Change Windows DNS to 8.8.8.8 or 1.1.1.1
+   - Network Settings → Change adapter options → Properties → IPv4 → DNS
+
+2. Use a VPN that provides different DNS
+
+3. Access from a mobile device or different network
+
+## Current ngrok URL:
+https://e02efee2c7d9.ngrok-free.app
+
+## To Remove the Fix Later:
+Remove the line containing "e02efee2c7d9.ngrok-free.app" from:
+C:\Windows\System32\drivers\etc\hosts
